@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7e9;
+    color: #24452b;
+}
+
+header {
+    background: linear-gradient(120deg, #174d2c, #75a84b);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background-color: #284b2d;
+    text-align: center;
+    padding: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd66b;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: #e4edcf;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #255c32;
+}
+
+.hero p {
+    margin: 15px;
+    font-size: 20px;
+}
+
+.hero img {
+    width: 85%;
+    max-width: 850px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #28613a;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+#products {
+    background-color: #edf2df;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000020;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #fff3d6;
+}
+
+.card h3 {
+    color: #39763e;
+    margin-bottom: 12px;
+}
+
+.farm {
+    background: linear-gradient(#c8e4bb, #6d9e55);
+    color: #21452a;
+    padding: 65px 20px;
+}
+
+.farm-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px;
+}
+
+.farm-icons span {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.farm h3 {
+    margin-top: 25px;
+}
+
+#contact {
+    background: #fff9e9;
+    line-height: 2;
+}
+
+footer {
+    background: #183b26;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
